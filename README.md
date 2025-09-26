@@ -1,59 +1,40 @@
-# GridLayout
+# GridLayout (*Angular*)
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.3.
 
-## Development server
+# ℹ️ Overview
 
-To start a local development server, run:
+`GridLayout` is a boilerplate designed for creating ready-to-use grid layouts.
+It’s ideal for dashboard and panel-type UIs, offering a structured layout with:
 
-```bash
-ng serve
+- Navbar
+- Sidebar
+- Main content area
+- Footer
+
+# ⚡ Features
+
+- Fully responsive grid layout
+- Basic Navbar, Sidebar, Main, Footer structure
+- Perfect starting point for dashboard panels
+- Easily customizable
+
+# 🛠️ Setup
+
+### Setting up the project is straightforward:
+
+1. Install dependencies:
 ```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+npm install
 ```
+2. Configure your `RouterOutlet` in `Angular`.
+3. All route views will render inside the `<main>` element.
+4. Adjust the Sidebar, Navbar, and Footer as needed.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+# 💡 Tip
 
-```bash
-ng generate --help
-```
+### To create a dynamic open/close sidebar on small screens:
 
-## Building
+- Add a button that toggles the .show class on the <aside> element via JavaScript.
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### This allows a smooth sidebar toggle effect for mobile devices.
